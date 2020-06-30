@@ -8,6 +8,7 @@ providing the algorithm a data set of a bunch of square
 **footages** and giving the algorithm the, quote, right answer for a number of houses. And
 then we want the algorithm to **learn the association** between the inputs and the outputs
 and to sort of give us more of the right answers
+
 ###  unsupervised learning problem
  an algorithm may find structure in the data in the form of the data being
 partitioned into two clusters, or** clustering **is sort of one example of an unsupervised
